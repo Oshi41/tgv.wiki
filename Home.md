@@ -7,7 +7,7 @@ Examples
 
 ## Wiki content
 
-Routing
+[Routing](https://github.com/Oshi41/tgv/wiki/Routing)
 
 Middleware
 
