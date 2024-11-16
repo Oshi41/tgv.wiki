@@ -12,7 +12,7 @@ app.Get('/users', async (ctx, next, err) => {
 ```
 
 
-> GET /users HTTP/1.0
+> GET /users HTTP/1.1
 
 
 >> 200 OK
@@ -38,7 +38,7 @@ app.Post('/users/create', async (ctx, next, err) => {
 ```
 
 
->POST /users/create HTTP/1.0
+>POST /users/create HTTP/1.1
 >```
 >{
 >  Id: "123456-abcd-abcd-123456",
@@ -67,7 +67,7 @@ app.Delete('/users/delete/:id', async (ctx, next, err) => {
 });
 ```
 
-> DELETE /users/delete/123456-abcd-abcd-123456 HTTP/1.0
+> DELETE /users/delete/123456-abcd-abcd-123456 HTTP/1.1
 
 >> 200 OK
 
@@ -90,7 +90,7 @@ app.Patch('/users/rename/:id', async (ctx, next, err) => {
 });
 ```
 
-> PATCH /users/delete/123456-abcd-abcd-123456 HTTP/1.0
+> PATCH /users/delete/123456-abcd-abcd-123456 HTTP/1.1
 > Edward
 
 >> 200 OK
