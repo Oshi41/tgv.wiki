@@ -2,7 +2,7 @@ Routing refers to how an application’s endpoints (URIs) respond to client requ
 
 To achieve this App class introduces multiple methods:
 
-# Redirecting methods
+# Route methods
 
 ### Get
 ```
@@ -24,21 +24,29 @@ app.Get('/users', async (ctx, next, err) => {
 >>]
 >>```
  
-### Post
+### Post | Put
 ```
-app.Post('/users/create', async (ctx, next, err) => {
-    var user = await ctx.Body<User>();
+async Task Handle(Context ctx, Action next, Exception? _)
+{
+   var user = await ctx.Body<User>();
     if (allUsers.Any(x => x.Id == user.Id) {
        await ctx.Send(HttpStatusCode.BadRequest);
        return;
     }
    allUsers.Add(user);
    await ctx.Send(HttpStatusCode.OK);
-});
+}
+
+app.Post('/users/create', Handle);
+app.Put('/users/create', Handle);
 ```
 
 
->POST /users/create HTTP/1.1
+> POST /users/create HTTP/1.1
+
+or
+
+> PUT /users/create HTTP/1.1
 >```
 >{
 >  Id: "123456-abcd-abcd-123456",
