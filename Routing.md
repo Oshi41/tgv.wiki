@@ -1,4 +1,79 @@
-Routing refers to how an application’s endpoints (URIs) respond to client requests.
+This document provides a simple guide to understanding and implementing routing in the TGV project. The routing system is built quite similar to ExpressJS concepts, designed to handle HTTP requests efficiently.
+
+## What are Routes?
+
+In TGV, routes are endpoints that process HTTP requests. Each route combines a path and a request method (e.g., GET, POST).
+
+#### Route Path:
+The route path determines how incoming URLs are matched. TGV converts these paths into regular expressions (regex) for flexibility and precision.
+
+## Parsing Rules for Route Paths
+TGV uses the following syntax rules for parsing route paths into regex expressions:
+
+1. `*` (Wildcard)
+     * Matches any value, including nested paths.
+     * Example:\
+       Route: `*`\
+       Matches: `/`, `/path`, `/nested/path`
+2. `:param` (Parameter Template)
+    * Denotes a dynamic segment in the route.
+    * The parameter name starts with `:`.
+    * Matches any value and stores it as a parameter by name.
+    * If the parameter is at the end of the string, it may also appear in the query string.
+    * Example:\
+Route: `/:userId`\
+Matches: `/123`, `/user42`, `?userId=456`\
+Captures: `userId = 123`, `userId = 42`, or `userId = 456`
+3. string or regex Expression
+    * Matches a specific string or regex pattern.
+    * Useful for fixed segments or advanced pattern matching.
+    * Example:\
+Route: `/abc123`\
+Matches: `/abc123`
+    * Example with regex:\
+Route: `/\\d+`\
+Matches: `/123`, `/456` (digits only)
+
+## Defining Routes
+
+### Example 1: Fixed Path
+
+```
+app.Get("/hello", async (ctx, next, _) => {
+    await ctx.Text("world");
+});
+```
+* Matches `/hello`
+* Sends `world` as the response.
+
+### Example 2: Wildcard Route
+```
+app.Get("*", async (ctx, next, _) => {
+    res.send("Catch-All Route");
+});
+```
+* Matches any path (e.g., `/test`, `/random`) and sends `Catch-All Route`.
+
+### Example 3: Parameterized Route with possible Query String Parameter
+```
+app.Get("/:username", async (ctx, next, _) => {
+    var user = ctx.Parameters["username"]; // Captures the dynamic part of the route
+    await ctx.Text($"Hello, {user}!");
+});
+```
+* Matches `/john`, `/jane`, `/?username=james`
+* Captures username and returns `Hello, [username]!`.
+
+
+
+
+
+
+
+
+
+
+
 
 To achieve this App class introduces multiple methods:
 
