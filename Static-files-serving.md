@@ -5,7 +5,7 @@ This guide explains how to use the static file serving middleware in the TGV pro
 ---
 
 ## **Purpose**
-The static file serving middleware enables your application to serve static files (like `.html`, `.css`, `.js`, or log files) from a specified directory. It ensures secure access to files only within the given folder and its subfolders. Available on [NuGet](https://www.nuget.org/packages/tgv-serve-static/)
+The static file serving middleware enables your application to serve static files (like `.html`, `.css`, `.js`, or log files) from a specified directory. It ensures secure access to files only within the given folder and its subfolders. Available on [NuGet](https://www.nuget.org/packages/tgv-serve-static/).
 
 ---
 
