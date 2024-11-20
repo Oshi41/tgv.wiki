@@ -11,8 +11,8 @@ Fast, minimalistic and cross-platform HTTP server ([NuGet link](https://www.nuge
 
 -  [Static files serving](https://github.com/Oshi41/tgv/wiki/Static-files-serving)
 -  Session
--  Cors (in progress)
--  Authentication (in progress)
+-  [Cors](https://github.com/Oshi41/tgv/wiki/CORS)
+-  Authentication
 
 
 
