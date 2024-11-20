@@ -1,7 +1,7 @@
 ![tgv_small](https://github.com/user-attachments/assets/f371de78-3264-48e9-a930-a473c2c50989)
 
 # TGV
-Fast, minimalistic and cross-platform HTTP server.
+Fast, minimalistic and cross-platform HTTP server ([NuGet link](https://www.nuget.org/packages/tgv/)).
 
 ## Wiki content
 
