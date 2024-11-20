@@ -9,7 +9,7 @@ Fast, minimalistic and cross-platform HTTP server.
 
 [Middleware](https://github.com/Oshi41/tgv/wiki/Middleware)
 
--  Static files serving
+-  [Static files serving](https://github.com/Oshi41/tgv/wiki/Static-files-serving)
 -  Session
 -  Cors (in progress)
 -  Authentication (in progress)
