@@ -3,13 +3,11 @@
 # TGV
 Fast, minimalistic and cross-platform HTTP server.
 
-Examples
-
 ## Wiki content
 
 [Routing](https://github.com/Oshi41/tgv/wiki/Routing)
 
-Middleware
+[Middleware](https://github.com/Oshi41/tgv/wiki/Middleware)
 
 -  Static files serving
 -  Session
