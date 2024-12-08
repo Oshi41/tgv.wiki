@@ -13,6 +13,7 @@ Fast, minimalistic and cross-platform HTTP server ([NuGet link](https://www.nuge
 -  [Session](https://github.com/Oshi41/tgv/blob/master/tgv-session/README.md)
 -  [Cors](https://github.com/Oshi41/tgv/blob/master/tgv-cors/README.md)
 -  [Authentication](https://github.com/Oshi41/tgv/blob/master/tgv-auth/README.MD)
+-  [Tgv Server](https://github.com/Oshi41/tgv/blob/master/tgv-server/README.MD)
 
 
 
