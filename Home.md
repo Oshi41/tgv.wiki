@@ -9,10 +9,10 @@ Fast, minimalistic and cross-platform HTTP server ([NuGet link](https://www.nuge
 
 [Middleware](https://github.com/Oshi41/tgv/wiki/Middleware)
 
--  [Static files serving](https://github.com/Oshi41/tgv/wiki/Static-files-serving)
--  Session
--  [Cors](https://github.com/Oshi41/tgv/wiki/CORS)
--  Authentication
+-  [Static files serving](https://github.com/Oshi41/tgv/blob/master/tgv-serve-static/README.md)
+-  [Session](https://github.com/Oshi41/tgv/blob/master/tgv-session/README.md)
+-  [Cors](https://github.com/Oshi41/tgv/blob/master/tgv-cors/README.md)
+-  [Authentication](https://github.com/Oshi41/tgv/blob/master/tgv-auth/README.MD)
 
 
 
